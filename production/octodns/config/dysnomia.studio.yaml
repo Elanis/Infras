@@ -42,10 +42,6 @@ _github-challenge-dysnomia-studio:
   ttl: 0
   type: TXT
   value: 231b2aaa08
-alchemistry-leaderboard:
-  ttl: 0
-  type: CNAME
-  value: dysnomia.studio.
 blog:
   ttl: 0
   type: CNAME
@@ -87,10 +83,6 @@ oxygen:
 - ttl: 0
   type: AAAA
   value: '2a01:4f8:151:64ec::2'
-'prd.manufacturinc':
-  ttl: 0
-  type: CNAME
-  value: dysnomia.studio.
 protonmail2._domainkey:
   ttl: 0
   type: CNAME
@@ -103,10 +95,6 @@ protonmail._domainkey:
   ttl: 0
   type: CNAME
   value: protonmail.domainkey.ducgpwqr2eyjqai73ymbh53s34wsmrkkidsbiaakuh2qa3f6yjraa.domains.proton.ch.
-'ptb.manufacturinc':
-  ttl: 0
-  type: CNAME
-  value: dysnomia.studio.
 sonar:
   ttl: 0
   type: CNAME
